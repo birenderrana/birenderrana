@@ -1,58 +1,64 @@
 # Hi there! I'm Birender Rana 🛡️☁️
-### Security Engineer | Cloud Infrastructure & DevSecOps Implementation
-**8+ Years of Expertise in Mission-Critical Network Security**
+### Cloud Security Engineer | Zero Trust Architecture & Infrastructure Security
+**7+ Years of Expertise in Mission-Critical Network & Cloud Security**
 
 <p align="left">
-<a href="https://www.linkedin.com/in/birenderrana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:birendersingh98@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/birenderrana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:birendersingh98@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ## 👨‍💻 Professional Profile
-I am a **Network Security Professional** currently bridging the gap between traditional infrastructure and modern **Cloud-Native ecosystems**. With a deep background in **SASE, ZTNA, and Enterprise Routing (BGP/IPsec)**, I am now focused on automating security at scale.
+I am a **Cloud Security Professional** with 7+ years of experience specializing in the convergence of enterprise networking and cloud-native security. I actively bridge the gap between traditional infrastructure and modern **SASE architectures**. With a comprehensive background spanning **CASB, ZTNA**, and wide-scale enterprise network engineering (BGP, IPsec), my focus is on designing and securing scalable cloud environments.
 
-- 🏗️ **Current Path:** Architecting secure environments using **Terraform** and **Kubernetes**.
-- 🛡️ **DevSecOps Integration:** Building automated CI/CD pipelines with **SAST, DAST, and SCA** guardrails.
-- ⚙️ **Expertise:** Solving complex interoperability issues between legacy hardware and cloud-edge solutions.
+- ☁️ **Cloud Edge & SASE:** Expertise in diagnosing complex interoperability issues between enterprise firewalls and cloud-edge solutions.
+- 🔒 **Zero Trust Architecture:** Scaling ZTNA deployments and enforcing CASB data security policies for global enterprises.
+- ⚙️ **Security Automation:** Leveraging **Python** and **Terraform** to automate security posture, infrastructure provisioning, and compliance at scale.
+
+### 📜 Certifications
+- 🛡️ **Netskope Security Cloud Operation and Administration**
+- ☁️ **AWS Security Deep Dive**
+- 🔒 **JNCIS-Sec**
 
 ---
 
 ## 🛠️ Technical Arsenal
 
-### 🚀 Orchestration & Infrastructure (IaC)
-<p align="left">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
-
-### 🛡️ The "Sec" in DevSecOps (Scanning & Analysis)
-<p align="left">
-  <img src="https://img.shields.io/badge/SAST-SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
-  <img src="https://img.shields.io/badge/SCA-Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white" />
-  <img src="https://img.shields.io/badge/DAST-OWASP_ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Image_Scan-Trivy-4441E5?style=for-the-badge" />
-</p>
-
-### 🌐 Networking & Cloud Security (The Foundation)
+### 🌐 Cloud Security & Zero Trust (Core Focus)
 <p align="left">
   <img src="https://img.shields.io/badge/SASE-Netskope-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CASB-Data_Security-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ZTNA-Zero_Trust-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BGP-Routing-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Security-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+</p>
+
+### 🚀 Infrastructure, Automation & IaC
+<p align="left">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+
+### 📡 Enterprise Networking (The Foundation)
+<p align="left">
+  <img src="https://img.shields.io/badge/BGP_OSPF-Routing-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IPsec_GRE-VPN-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/L2_Switching-Protocols-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Packet_Analysis-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
 ---
 
-## 🏗️ DevSecOps Implementation Workflow
-I advocate for a **"Shift-Left"** security strategy where infrastructure is validated before it is deployed:
-1. **Code:** Linting and **SAST** (SonarQube) scanning on every commit.
-2. **Build:** **SCA** (Snyk) to check for vulnerable dependencies and **Trivy** for Docker image scanning.
-3. **Deploy:** Infrastructure provisioning via **Terraform** with state locking and remote backends.
-4. **Monitor:** Continuous **DAST** (OWASP ZAP) and K8s runtime security.
+## 🏗️ Cloud Security Implementation Strategy
+My approach to security prioritizes identity, perimeter defense, and automation:
+1. **Secure Access:** Enforcing least-privilege access using **ZTNA** and monitoring data flow with **CASB** policies.
+2. **Infrastructure as Code:** Provisioning secure-by-default cloud resources (AWS/K8s) using **Terraform** to eliminate manual configuration drift.
+3. **Traffic Inspection:** Deep packet analysis (Wireshark) to optimize secure application performance across IPsec/GRE tunnels.
+4. **Continuous Compliance:** Integrating vulnerability scanning (Trivy) and policy checks into **GitHub Actions** workflows.
 
 ---
 
@@ -65,6 +71,6 @@ I advocate for a **"Shift-Left"** security strategy where infrastructure is vali
 ---
 
 <p align="center">
-  <b><i>"Securing the cloud, one YAML file at a time."</i></b><br>
-  📫 <b>Open for collaborations on Cloud Security, K8s Hardening, and SRE.</b>
+  <b><i>"Securing the cloud edge and automating the rest."</i></b><br>
+  📫 <b>Open for collaborations on Cloud Security, SASE, and Network Automation.</b>
 </p>
